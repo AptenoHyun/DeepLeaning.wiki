@@ -4,8 +4,10 @@ Shared_ptr을 쓰려고 형변환을 하던 중 자꾸 메모리 주소가 바�
 `(((CMatrix<Ty>) * m_T)[i][j]) `
 이런식으로 바꿔 쓰니 
 
-`CMatrix<Ty>& tempMatrix = *m_T;
-std::cout << "ptr1 : "<<&(((CMatrix<Ty>) * m_T)[i][j]) << " : " << &tempMatrix[i][j] << std::endl;`
+`CMatrix<Ty>& tempMatrix = *m_T;`
+
+`std::cout << "ptr1 : "<<&(((CMatrix<Ty>) * m_T)[i][j]) << " : " << &tempMatrix[i][j] << std::endl;`
+
 `ptr1 : 007A3F88 : 007A3908`
 메모리 주소가 달라졌다.
 
